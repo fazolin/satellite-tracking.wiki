@@ -6,4 +6,10 @@
 
 [VÍDEO](https://www.youtube.com/watch?v=jukobjB46gQ)
 
-`AKSJKDASJD`
+## INSTRUCTABLES
+
+[LINK](https://www.instructables.com/Raspberry-Pi-NOAA-Weather-Satellite-Receiver/)
+
+## WXTOIMG
+
+[LINK](https://wxtoimgrestored.xyz)
