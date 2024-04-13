@@ -75,6 +75,7 @@ Finally, we'll need **wxtoimg** to convert the captured audio stream to an actua
 cd ~
 wget https://wxtoimgrestored.xyz/beta/wxtoimg-armhf-2.11.2-beta.deb
 sudo dpkg -i wxtoimg-armhf-2.11.2-beta.deb
+sudo apt install libxft2
 ```
 
 ## Testing Things Out
