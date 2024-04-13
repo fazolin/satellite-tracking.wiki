@@ -148,6 +148,10 @@ You need to tell wxtoimg where your base station is at, so it can properly gener
 
 Using your favorite text editor, create a new file named ~/.wxtoimgrc and put the following text in the file, substituting your values:
 ```
+sudo nano  ~/.wxtoimgrc
+```
+
+```
 Latitude: 41.7169
 Longitude: -72.7271
 Altitude: 25
