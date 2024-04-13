@@ -14,6 +14,11 @@ sudo reboot
 
 ## Install the Necessary Software
 
+Install **Git**
+```
+sudo apt install git
+```
+
 The first thing we need is the **USB drivers** for the RTL dongle:
 ```
 sudo apt-get install libusb-1.0
