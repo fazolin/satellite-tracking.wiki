@@ -66,7 +66,7 @@ We need a way to know when the satellites will pass overhead. We'll use an appli
 ```
 sudo apt install wget libncurses-dev libasound2-dev
 wget https://www.qsl.net/kd2bd/predict-2.3.1.tar.gz
-tar xvfz predict-2.2.7.tar.gz
+tar xvfz predict-2.3.1.tar.gz
 cd predict-2.3.1
 sudo ./configure /usr/bin
 ```
