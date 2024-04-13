@@ -71,7 +71,7 @@ Once all the software is installed, make sure your USB dongle is connected and r
 sudo rtl_test
 ```
 You should see the following output:
-``
+```
 Found 1 device(s):
   0:  Realtek, RTL2838UHIDIR, SN: 00000001
 
@@ -84,7 +84,7 @@ Info: This tool will continuously read from the device, and report if
 samples get lost. If you observe no further output, everything is fine.
 
 Reading samples in async mode...
-``
+```
 If you receive any error messages, you'll need to troubleshoot them before continuing. If your RTL Dongle isn't working at this point, it won't do any good to continue.
 
 You need to run predict one time to set your ground station location. To do that you'll need your latitude and longitude. You can get your latitude and longitude from google maps by searching for your address, the right clicking on the pointer and selecting "What's Here". One thing to note is that Google displays North as positive and East as positive numbers. Predict uses North as positive but **WEST** as positive. Make sure to adjust accordingly, or your predictions will be no good.
