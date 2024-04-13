@@ -226,6 +226,19 @@ if [ $MAXELEV -gt 19 ]
     echo ${1//" "}${OUTDATE} $MAXELEV
 
     echo "/home/pi/weather/predict/receive_and_process_satellite.sh \"${1}\" $2 /home/pi/weather/${1//" "}${OUTDATE} /home/pi/weather/predict/weather.tle $var1 $TIMER" | at `date --date="TZ=\"UTC\" $START_TIME" +"%H:%M %D"`
+
+fi
+
+nextpredict=`expr $var2 + 60`
+
+PREDICTION_START=`/usr/bin/predict -t /home/pi/weather/predict/weather.tle -p "${1}" $nextpredict | head -1`
+PREDICTION_END=`/usr/bin/predict -t /home/pi/weather/predict/weather.tle -p "${1}"  $nextpredict | tail -1`
+
+MAXELEV=`/usr/bin/predict -t /home/pi/weather/predict/weather.tle -p "${1}" $nextpredict | awk -v max=0 '{if($5>max){max=$5}}END{print max}'`
+
+var2=`echo $PREDICTION_END | cut -d " " -f 1`
+
+done
 ```
 When the time comes for a give pass to be recorded and processed, at kicks off the final script **'receive_and_process_satellite.sh'**. When this script is called, it uses rtl_fm to receive the audio from the satellite pass, and sends that audio to sox for processing. Sox saves the audio to a file. Once the pass is complete, wxmap is called to generate an overlay map for the image. Finally, wxtoimg is called to generate the actual image and place the overlay map on it.
 
