@@ -254,9 +254,9 @@ fi
 ```
 Once all three scripts have been created, we need to make the executable, by issuing the following commands:
 ```
-chmod +x schedule_all.sh
-chmod +x schedule_satellite.sh
-chmod +x receive_and_process_satellite.sh
+sudo chmod +x schedule_all.sh
+sudo chmod +x schedule_satellite.sh
+sudo chmod +x receive_and_process_satellite.sh
 ```
 Now, the last step in automating the reception is to schedule the first script to run just after midnight. Run the following command:
 ```
