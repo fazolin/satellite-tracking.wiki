@@ -55,7 +55,11 @@ sudo apt-get install at
 ```
 We need a way to know when the satellites will pass overhead. We'll use an application called **predict**:
 ```
-sudo apt-get install predict
+sudo apt install wget libncurses-dev libasound2-dev
+wget https://www.qsl.net/kd2bd/predict-2.3.1.tar.gz
+tar xvfz predict-2.2.7.tar.gz
+cd predict-2.3.1
+sudo ./configure /usr/bin
 ```
 Finally, we'll need **wxtoimg** to convert the captured audio stream to an actual image:
 ```
