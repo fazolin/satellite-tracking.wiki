@@ -26,6 +26,10 @@ We need to make sure the Raspberry Pi doesn't load any SDR kernel modules that w
 
 Using your favorite text editor, create a new file named /etc/modprobe.d/no-rtl.conf and put the following text in the file. You need to run that text editor as sudo (i.e. 'sudo vi' or 'sudo nano' etc) to write to the modprobe.d directory:
 ```
+sudo nano named /etc/modprobe.d/no-rtl.conf
+```
+
+```
 blacklist dvb_usb_rtl28xxu
 blacklist rtl2832
 blacklist rtl2830
