@@ -9,7 +9,6 @@ Update Raspbian
 ```
 sudo apt update
 sudo apt upgrade
-sudo reboot
 ```
 
 ## Install the Necessary Software
